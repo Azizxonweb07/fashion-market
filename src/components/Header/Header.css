@@ -1,0 +1,146 @@
+.header-logo-box img {
+    width: 80px;
+    height: 80px;
+}
+
+header {
+    margin: 0 auto;
+    width: 95%;
+
+}
+
+.header-search-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    max-width: 430px;
+    width: 100%;
+    border: 1px solid #ccc;
+    padding: 16px 15px;
+    border-radius: 30px;
+}
+
+.header-search-box i {
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.header-search-box input {
+    outline: none;
+    background: transparent;
+    border: none;
+    width: 100%;
+}
+
+.header-search-box input {
+    caret-color: rgb(213, 215, 255);
+    /* Bu yerda istalgan rangni qo'yish ingiz mumkin */
+}
+
+.header-search-box input::placeholder {
+    color: white;
+    font-size: 16px;
+}
+
+.header-inside {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 26px 0;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-link {
+    font-weight: 400;
+    text-decoration: none;
+    color: white;
+}
+
+.header-right,
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-icons i {
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+}
+
+.header-right button {
+    border: 1px solid white;
+    border-radius: 8px;
+    background: transparent;
+    color: white;
+    max-width: 108px;
+    width: 100%;
+    min-height: 38px;
+    padding: 9px 31px;
+    font-size: 16px;
+    font-weight: 550;
+    cursor: pointer;
+}
+
+.header-user i {
+    cursor: pointer;
+    color: white;
+}
+
+.header-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+/* Dropdown containerni relative qilamiz */
+.nav-item.dropdown,
+.header-user {
+    position: relative;
+    /* Bu dropdown absolute uchun kerak */
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+    position: absolute;
+    /* elementni flow’dan chiqarib, tepadan surilmasligini ta’minlaydi */
+    top: 35px;
+    /* konteyner pastidan boshlash */
+    right: -80px;
+    /* o‘ngga joylash */
+    background-color: #1e1e3f;
+    color: white;
+    padding: 10px 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    min-width: 190px;
+    width: 100%;
+    z-index: 1000;
+    padding: 20px;
+}
+
+/* Dropdown elementlari */
+.dropdown-menu li {
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 12px;
+    border-bottom: 1px solid #ccc;
+}
+
+.dropDown-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.dropdown-menu li:hover {
+    background-color: #2a2a50;
+}
